@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="BlastoSeg Core — deep learning framework for blastocyst anatomical segmentation; conceptual illustration" width="100%">
+</p>
+
 <h1 align="center">BlastoSeg Core</h1>
 <p align="center"><strong>Deep Learning Framework for Blastocyst Anatomical Segmentation</strong></p>
 <p align="center">Biomedical Image Analysis · Dataset Engineering · Reproducible AI</p>
